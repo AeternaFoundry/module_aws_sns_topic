@@ -20,6 +20,7 @@ resource "aws_sns_topic" "sns_topics" {
   lambda_failure_feedback_role_arn         = each.value.lambda_failure_feedback_role_arn
   lambda_success_feedback_role_arn         = each.value.lambda_success_feedback_role_arn
   lambda_success_feedback_sample_rate      = each.value.lambda_success_feedback_sample_rate
+  maximum_message_size                     = each.value.maximum_message_size
   name                                     = each.value.name
   name_prefix                              = each.value.name_prefix
   policy                                   = each.value.policy

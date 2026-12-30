@@ -21,6 +21,7 @@ Optional:
     - lambda_failure_feedback_role_arn
     - lambda_success_feedback_role_arn
     - lambda_success_feedback_sample_rate
+    - maximum_message_size
     - name
     - name_prefix
     - policy
@@ -54,6 +55,7 @@ EOT
     lambda_failure_feedback_role_arn         = optional(string)
     lambda_success_feedback_role_arn         = optional(string)
     lambda_success_feedback_sample_rate      = optional(number)
+    maximum_message_size                     = optional(number)
     name                                     = optional(string)
     name_prefix                              = optional(string)
     policy                                   = optional(string)

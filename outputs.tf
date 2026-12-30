@@ -86,6 +86,10 @@ output "sns_topics_lambda_success_feedback_sample_rate" {
   description = "Map of lambda_success_feedback_sample_rate values across all sns_topics, keyed the same as var.sns_topics except keys with no lambda_success_feedback_sample_rate are omitted"
   value       = { for k, v in aws_sns_topic.sns_topics : k => v.lambda_success_feedback_sample_rate if v.lambda_success_feedback_sample_rate != null }
 }
+output "sns_topics_maximum_message_size" {
+  description = "Map of maximum_message_size values across all sns_topics, keyed the same as var.sns_topics except keys with no maximum_message_size are omitted"
+  value       = { for k, v in aws_sns_topic.sns_topics : k => v.maximum_message_size if v.maximum_message_size != null }
+}
 output "sns_topics_name" {
   description = "Map of name values across all sns_topics, keyed the same as var.sns_topics except keys with no name are omitted"
   value       = { for k, v in aws_sns_topic.sns_topics : k => v.name if v.name != null && length(v.name) > 0 }
